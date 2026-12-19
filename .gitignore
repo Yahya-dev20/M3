@@ -1,0 +1,8 @@
+﻿# Fichiers temporaires et outils locaux
+/tmp/
+
+# Archive source redondante
+/Mini-projet-3.zip
+
+# Métadonnées locales d’automatisation
+/.github/modernize/
